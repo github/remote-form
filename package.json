@@ -27,13 +27,13 @@
   "license": "MIT",
   "devDependencies": {
     "@github/prettier-config": "0.0.4",
-    "@vitest/browser": "4.1.12",
-    "@vitest/browser-playwright": "4.1.12",
+    "@vitest/browser": "5.1.2",
+    "@vitest/browser-playwright": "5.1.2",
     "eslint": "^9.39.4",
     "eslint-plugin-github": "^6.0.0",
     "playwright": "1.60.0",
     "typescript": "^4.7.3",
-    "vitest": "4.1.12"
+    "vitest": "5.1.2"
   },
   "overrides": {
     "@typescript-eslint/typescript-estree": {
